@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SEIGI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="industrial.css">
+  <script defer src="dialogues.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main>
+    <section id="home" aria-label="ラウンド選択">
+      <div class="art"><div class="game-mark" aria-label="SEIGI セイギ">SEIGI</div><span class="versus" aria-hidden="true">VS</span><img id="portrait" src="assets/sprites/home_satsugi1.png" alt="殺戯"><div id="unknown-portrait" hidden aria-label="未解禁のキャラクター">？</div></div>
+      <div class="selection"><h1>マナー警察、出動！</h1><p class="intro">マップの相手を選んで、実力行使！</p><div class="mission-map" aria-label="キャラクター選択マップ"><svg viewBox="0 0 500 280" preserveAspectRatio="none" aria-hidden="true"><polyline class="map-route-shadow" points="60,81.2 185,81.2 310,81.2 435,81.2 465,120 465,165 435,201.6 310,201.6 185,201.6 60,201.6"/><polyline class="map-route" points="60,81.2 185,81.2 310,81.2 435,81.2 465,120 465,165 435,201.6 310,201.6 185,201.6 60,201.6"/></svg><div id="map-nodes"></div></div><div class="round-panel"><div id="rounds"></div></div><p id="save-note" role="status"></p></div>
+    </section>
+    <section id="game" hidden aria-label="ゲーム画面">
+      <div class="battle-area"><div class="viewport"><canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="マウスで移動、左クリック長押しで射撃"></canvas>
+        <div class="battle-hud">
+          <span id="player-hp-label" class="hp-label player-hp-label"></span>
+          
+          <span id="enemy-hp-label" class="hp-label enemy-hp-label"></span>
+        </div>
+        <div id="dialogue" hidden><img id="talk-portrait" alt=""><button id="line"><span id="speaker"></span><span id="speech"></span></button></div>
+        <div id="overlay" hidden><p id="result-label"></p><h2 id="result-title"></h2><p id="result-text"></p><button id="resume">再開する</button><button id="next" hidden>次へ</button><button id="retry">もう一度挑戦 / R</button><button id="return">ステージ選択へ</button></div>
+      </div></div>
+    </section>
+    <div id="rotate-notice" hidden role="status"><span aria-hidden="true">↻</span><h2>横向きにしてください</h2><p>スマートフォンを横向きにすると<br>ゲームを続けられます。</p></div>
+    <p id="loading" role="status">画像を読み込んでいます…</p>
+  </main>
+</body>
+</html>
+
+
+
+
+

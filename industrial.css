@@ -1,0 +1,185 @@
+/* Facility control panels: black, violet, and hazard yellow. */
+:root,[data-character],#home,#home[data-character]{color-scheme:dark;--ink:#eeebf5;--accent:#ae8bfa;--tint:#211a31;--muted:#8b8499;--line:#41374f;--yellow:#e5c84e;--tape:repeating-linear-gradient(135deg,#e5c84e 0 10px,#101014 10px 20px);font-family:'Yu Gothic',Meiryo,sans-serif}
+:root{background:#0c0b10;color:var(--ink)}
+button{background:#18141f;border:1px solid #574569;border-radius:0;color:var(--ink);box-shadow:none;transition:background .15s,border-color .15s,color .15s}
+button:hover:not(:disabled){background:#312341;border-color:var(--accent);color:#f5edff;transform:none;box-shadow:none}
+button:active:not(:disabled){transform:translateY(1px)}
+button:focus-visible{outline:2px solid var(--yellow);outline-offset:4px}
+button:disabled{color:#736d7e;border-color:#37303f;box-shadow:none}
+#home{position:relative;background:#100e16}
+#home::before{content:'';position:absolute;top:0;left:0;right:0;height:7px;background:var(--tape);z-index:2;pointer-events:none}
+.art{background:radial-gradient(ellipse at 55% 46%,#67418a32,transparent 65%),linear-gradient(145deg,#1f182c,#0c0b12);border-right:1px solid #4d395f;min-height:100%}
+.art::before{inset:0;z-index:-1;background-image:linear-gradient(#ab8bdb0b 1px,transparent 1px),linear-gradient(90deg,#ab8bdb0b 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent)}
+.art::after{display:block;inset:auto -10% 12%;height:17px;background:var(--tape);transform:rotate(-7deg);box-shadow:0 0 0 5px #0c0b12;opacity:.8;z-index:0}
+.art>img{height:84%;bottom:5%;filter:drop-shadow(0 15px 25px #0006);z-index:1}
+.game-mark{color:#eee9f8;-webkit-text-stroke:0;transform:none;text-shadow:none;letter-spacing:-3px;font-size:clamp(40px,5vw,78px);z-index:2}
+.game-mark span{color:#8e809f;transform:none;font-weight:500;letter-spacing:.08em;font-size:10px;margin-top:16px}
+.art-index{display:block;writing-mode:vertical-rl;top:38px;right:22px;color:#6e5c84;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;padding:0;font:9px Arial,sans-serif;letter-spacing:3px}
+.art-index{font-size:0}
+.art-index::after{content:'SUBJECT ARCHIVE / SEIGI';font-size:9px}
+.art-corner{display:none}
+.art-caption{bottom:5%;left:7%;background:#100e18ed;border:1px solid #594369;border-left:3px solid var(--yellow);border-radius:0;padding:15px 22px;box-shadow:none;transform:none;color:var(--yellow);letter-spacing:.12em;font-weight:700;z-index:2}
+.art-caption::before{display:none}
+.art-caption span{font-size:clamp(17px,1.9vw,27px);color:var(--ink);letter-spacing:.06em;margin-top:9px}
+.selection{background:radial-gradient(ellipse at 100% 0,#44265b1c,transparent 70%),#100e16;padding-top:36px;padding-bottom:32px}
+.eyebrow{background:transparent;color:var(--yellow);padding:0;border-radius:0;font-size:10px;letter-spacing:.12em;font-weight:700;margin-bottom:20px}
+.eyebrow>span,.status-dot{border-radius:0;background:var(--yellow);box-shadow:none}
+.selection h1{color:var(--ink);text-shadow:none;letter-spacing:.03em;font-size:clamp(32px,3.5vw,56px);font-weight:900;line-height:1.4}
+.selection .intro{color:#9b90a9;font-weight:500;font-size:12px}
+.mission-map{border:1px solid #4b395c;border-radius:0;background:radial-gradient(#9171b227 1px,transparent 1px),#14101d;background-size:18px 18px;box-shadow:inset 0 0 40px #0003;margin-bottom:24px}
+.mission-map::after{content:'';position:absolute;bottom:0;left:0;right:0;height:5px;background:var(--tape);opacity:.7;pointer-events:none}
+.map-coordinate{color:#93819e;background:#1b1424;border:1px solid #3c2e4d;padding:5px 8px;border-radius:0;letter-spacing:.1em;font-family:inherit;font-weight:500;top:10px;left:12px}
+.map-route-shadow{stroke:#6a459324;stroke-width:8}
+.map-route{stroke:#69537f;stroke-width:2;stroke-dasharray:none}
+.map-node{background:transparent!important;border:0!important;box-shadow:none!important;color:var(--ink)!important}
+.map-node:hover:not(:disabled){transform:translate(-50%,-26px);box-shadow:none}
+.node-circle{border:1px solid #9f7fc6;background:#241a33;color:#d5c2ee;box-shadow:0 0 0 4px #14101d;font-weight:700}
+.map-node:hover .node-circle{background:#3a2851;border-color:#c1a1ef;color:#fff;box-shadow:0 0 0 4px #14101d,0 0 0 5px #8668a6;transform:none}
+.map-node.selected .node-circle,.map-node.unavailable.selected .node-circle{background:#a887d3;border:1px solid #c7a7f3;color:#100c17;box-shadow:0 0 0 4px #14101d,0 0 0 5px var(--yellow)}
+.map-node.unavailable .node-circle{border:1px dashed #6e5a84;background:#1d1627;color:#83728f;box-shadow:0 0 0 4px #14101d}
+.node-name{color:#b7a7ca;font-weight:700}
+.map-node.selected .node-name{color:var(--yellow)}
+.map-node small{color:#72647f;font-family:inherit;font-weight:500}
+.map-node[data-character=satsugi]{--node-color:#e87979;--node-fill:#341b24}
+.map-node[data-character=saigi]{--node-color:#7bc796;--node-fill:#192e27}
+.map-node[data-character=kaigi]{--node-color:#7faef0;--node-fill:#1b263e}
+.map-node[data-character=seigi]{--node-color:#bd96ef;--node-fill:#2b1c3e}
+.map-node .node-circle,.map-node.unavailable .node-circle{color:var(--node-color);background:var(--node-fill);border-color:var(--node-color)}
+.map-node:hover .node-circle{color:var(--node-color);background:var(--node-fill);border-color:var(--node-color);box-shadow:0 0 0 4px #14101d,0 0 0 5px var(--node-color)}
+.map-node.selected .node-circle,.map-node.unavailable.selected .node-circle{background:var(--node-color);border-color:var(--node-color);color:#100c17;box-shadow:0 0 0 4px #14101d,0 0 0 5px var(--node-color)}
+.map-node .node-name,.map-node.selected .node-name{color:var(--node-color);font-family:Arial,sans-serif;font-size:10px;letter-spacing:1px}
+.map-node.locked .node-circle{border-style:dashed;opacity:.5}
+.map-node.locked .node-name{opacity:.5}
+.map-node.locked.selected .node-circle{background:var(--node-fill);color:var(--node-color);opacity:.85}
+#unknown-portrait{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(100px,18vw,260px) Arial,sans-serif;color:#897399;z-index:1}
+.versus{position:absolute;left:6%;top:45%;z-index:2;font:italic 900 clamp(44px,6vw,96px)/1 Arial,sans-serif;letter-spacing:-.08em;color:#c5a5ec;text-shadow:3px 3px 0 #100c18;pointer-events:none;transform:translateY(-50%)}
+@media(max-width:600px){.versus{left:8%;top:58%;font-size:54px}}
+/* Dialogue follows the speaking character without hazard decoration. */
+#line[data-character=satsugi],#speaker[data-character=satsugi]{--dialogue-color:#e87979;--dialogue-tint:#341b24}
+#line[data-character=saigi],#speaker[data-character=saigi]{--dialogue-color:#7bc796;--dialogue-tint:#192e27}
+#line[data-character=kaigi],#speaker[data-character=kaigi]{--dialogue-color:#7faef0;--dialogue-tint:#1b263e}
+#line[data-character=seigi],#speaker[data-character=seigi]{--dialogue-color:#bd96ef;--dialogue-tint:#2b1c3e}
+#line,#line:hover,#line:active{background:#131117f5;border:1px solid var(--dialogue-color);border-left:1px solid var(--dialogue-color);box-shadow:0 8px 24px #0003;transform:none;transition:none;color:var(--ink)}
+#line::before{display:none}
+#speaker{color:var(--dialogue-color);background:var(--dialogue-tint)}
+.round-panel{background:transparent;border:0;border-radius:0;padding:0;margin-bottom:0}
+.round-panel .list-heading{color:#8e809d;border-bottom:1px solid #35283f}
+.round-panel #selected-name{color:#c5ace9;font-weight:700}
+.round-row button:not(:disabled){background:#322242;border:1px solid #9671b8;border-left:3px solid var(--yellow);border-radius:0;color:#ede4f6;box-shadow:none;font-size:11px;font-weight:700}
+.round-row button:not(:disabled)::after{content:none}
+.round-row button:hover:not(:disabled){background:#49305f;color:#fff}
+.round-row button small,.round-row button:hover:not(:disabled) small{color:#c2aad8;font-size:11px;font-weight:600}
+.round-row button:disabled{background:repeating-linear-gradient(135deg,#1a1422,#1a1422 6px,#1e1726 6px,#1e1726 7px);border:1px dashed #463650;border-radius:0}
+.round-row button:disabled small{color:#786785}
+.note{color:#7d728a;font-size:10px;font-weight:500}
+#save-note{color:var(--yellow)}
+.battle-area{background:linear-gradient(90deg,#0c0a11,#1a1025,#0c0a11)}
+.viewport{box-shadow:0 0 60px #0006}
+.battle-hud{color:#f0eaf6}
+.hud-controls{background:#15101feb;color:#b6a8c5;border:1px solid #59426e;border-radius:0;box-shadow:none}
+.hud-controls button{color:#d8c3f5;background:#30203f;border:1px solid #7c5a98;border-radius:0;box-shadow:none}
+.hud-controls button:hover:not(:disabled){background:#5a3b75;color:#fff;border-color:#b190cd}
+.hud-controls button:disabled{background:#1c1624;color:#74637e;border-color:#43344d;box-shadow:none}
+#dialogue{background:linear-gradient(transparent 55%,#0d081860)}
+#line{background:linear-gradient(115deg,#1d1429f5,#110d18f5);color:var(--ink);border:1px solid #6b4d82;border-left:3px solid var(--yellow);border-radius:0;box-shadow:0 12px 30px #0005;padding:1.5cqw 2cqw;backdrop-filter:blur(8px)}
+#line::before{content:'';position:absolute;top:-.5cqw;left:-1px;right:-1px;height:.35cqw;background:var(--tape);pointer-events:none}
+#line:hover{background:linear-gradient(115deg,#261c32f5,#18101ff5);color:var(--ink);border-color:#916ab0;box-shadow:0 12px 30px #0005;transform:none}
+#speaker{color:#d4b8f6;background:#3a274b;align-self:flex-start;padding:.25cqw .8cqw;border-radius:0;font-size:1.25cqw;letter-spacing:.1em}
+#line small{color:#8a779e;font-weight:500}
+#overlay{background:radial-gradient(ellipse,#291b3aef,#0c0911f5);backdrop-filter:blur(10px);color:var(--ink)}
+#overlay::before{content:'マナー警察・活動報告';color:#927da8;font-family:inherit;font-weight:500;letter-spacing:.2em}
+#overlay::after{content:'';position:absolute;bottom:8%;left:30%;right:30%;height:.6cqw;background:var(--tape);opacity:.7;pointer-events:none}
+#overlay h2{color:#eee5fa;text-shadow:none;letter-spacing:.12em}
+#overlay p{color:#a392b5}
+#overlay #result-label{color:var(--yellow);background:transparent;padding:.4cqw 1.3cqw;border-radius:0;font-weight:700;letter-spacing:.18em}
+#overlay button{border:1px solid #614678;border-radius:0;box-shadow:none;font-weight:600}
+#overlay #resume,#overlay #retry{background:#48305f;color:#f2e8ff;border-color:#9c76bd;border-left:3px solid var(--yellow)}
+#overlay #resume:hover,#overlay #retry:hover{background:#63417f;color:#fff}
+#overlay #return{background:#17101f;color:#ae98be}
+#overlay #return:hover{background:#30203f;color:#eee5fa}
+#loading{background:#19121f;color:var(--yellow);border:1px solid #564065;border-radius:0;box-shadow:none}
+@media(max-width:900px){.map-node:hover:not(:disabled){transform:translate(-50%,-22px)}}
+@media(max-width:600px){.art{min-height:43dvh;border-right:0;border-bottom:1px solid #4d395f}.art>img{height:100%;bottom:0}.game-mark{font-size:46px;top:24px;left:24px}.game-mark span{font-size:9px}.selection h1{font-size:34px}.selection .intro{font-size:11px}.round-panel{padding:0}.map-coordinate{font-size:7px;padding:4px 8px}.note{font-size:9px}}
+/* Final dialogue rules: no hazard trim or hover effects. */
+#line,#line:hover,#line:active{background:#131117f5;border:1px solid var(--dialogue-color);border-left:1px solid var(--dialogue-color);box-shadow:0 8px 24px #0003;transform:none;transition:none;color:var(--ink)}
+#line::before{display:none;content:none}
+/* Speaker colors follow the same palette as the map. */
+#speaker[data-character=satsugi]{color:#e87979;background:#341b24}
+#speaker[data-character=saigi]{color:#7bc796;background:#192e27}
+#speaker[data-character=kaigi]{color:#7faef0;background:#1b263e}
+#speaker[data-character=seigi]{color:#bd96ef;background:#2b1c3e}
+/* Keep breathing room above the HP names. */
+.hp-label{top:2.92%}
+.art>img,#talk-portrait{image-rendering:auto}
+/* Plain button edges and a minimal pause screen. */
+.round-row button:not(:disabled){border-left:1px solid #9671b8}
+#overlay #resume,#overlay #retry{border-left:1px solid #9c76bd}
+#overlay.is-paused{background:#110d19eb}
+#overlay.is-paused::before,#overlay.is-paused::after{display:none;content:none}
+#overlay.is-paused h2{font-family:inherit;font-size:2.8cqw;font-weight:600;letter-spacing:.12em;margin-bottom:1cqw}
+#overlay.is-paused button{min-height:3.8cqw;font-weight:500}
+#overlay.is-simple{background:#110d19eb}
+#overlay.is-simple::before,#overlay.is-simple::after{display:none;content:none}
+#overlay.is-simple h2{font-family:inherit;font-size:2.8cqw;font-weight:600;letter-spacing:.12em;margin-bottom:1cqw}
+#overlay.is-simple button{min-height:3.8cqw;font-weight:500}
+#overlay.is-simple #retry{margin-top:0;background:#17101f;color:#ae98be;border:1px solid #614678}
+#overlay.is-simple #retry:hover{background:#30203f;color:#eee5fa}
+#overlay #next{background:#48305f;color:#f2e8ff;border:1px solid #9c76bd}
+#overlay #next:hover{background:#63417f;color:#fff}
+/* Fit short landscape screens, including browser chrome and display cutouts. */
+#game{padding:0}
+@media(orientation:landscape) and (max-height:600px) and (max-width:1400px){
+  body,main{height:100dvh;min-height:0;overflow:hidden}
+  #home{height:100dvh;min-height:0;grid-template-columns:44% 56%;padding:0}
+  .art{min-height:0;height:100%;border-right:1px solid #4d395f;border-bottom:0}
+  .art>img{width:100%;height:92%;right:0;bottom:0}
+  .game-mark{top:max(18px,env(safe-area-inset-top));left:max(22px,env(safe-area-inset-left));font-size:clamp(26px,7dvh,42px)}
+  .versus{left:6%;top:52%;font-size:clamp(34px,11dvh,60px)}
+  #unknown-portrait{font-size:35dvh}
+  .selection{min-height:0;padding:max(16px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) 24px;justify-content:flex-start}
+  .selection h1{font-size:clamp(18px,5.4dvh,30px);line-height:1.25;flex-shrink:0}
+  .selection .intro{font-size:clamp(9px,2.5dvh,12px);line-height:1.4;margin:6px 0 12px;letter-spacing:0;flex-shrink:0}
+  .mission-map{flex:1;min-height:0;max-height:none;aspect-ratio:auto;margin:0 0 12px}
+  .round-panel{flex-shrink:0;margin:0;padding:0}
+  .round-panel .round-row{padding:0;gap:0}
+  .round-panel .round-row button{min-height:36px;padding:9px;font-size:12px}
+  .map-node{width:58px;gap:5px}
+  .node-circle{width:34px;height:34px;font-size:18px}
+  .map-node,.map-node:hover:not(:disabled),.map-node:active:not(:disabled){transform:translate(-50%,-17px)}
+  .map-node .node-name{font-size:9px;letter-spacing:.5px}
+  #save-note{font-size:9px;margin:4px 0 0}
+  #overlay.is-simple button{min-height:36px;font-size:max(11px,1cqw)}
+}
+/* Paint through the safe area; keep the document flush with the viewport. */
+#rotate-notice{position:fixed;inset:0;z-index:20;background:#110d19f5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:#eee5fa}
+#rotate-notice>span{font:64px Arial,sans-serif;color:#bd96ef}
+#rotate-notice h2{font-size:20px;letter-spacing:.08em;margin:20px 0 12px}
+#rotate-notice p{font-size:13px;line-height:1.9;color:#a392b5}
+@media(orientation:portrait) and (max-width:600px){
+  html,body,main{height:100dvh;min-height:0;overflow:hidden}
+  body{overscroll-behavior:none}
+  #home{height:100dvh;min-height:0;grid-template-columns:1fr;grid-template-rows:36% minmax(0,1fr)}
+  .art{min-height:0;height:100%}
+  .art>img{width:78%;height:100%;right:-2%;bottom:0}
+  .game-mark{left:max(20px,env(safe-area-inset-left));top:max(20px,env(safe-area-inset-top));font-size:clamp(32px,6dvh,46px)}
+  .versus{font-size:clamp(36px,7dvh,54px)}
+  .selection{min-height:0;padding:16px max(20px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));justify-content:flex-start}
+  .selection h1{font-size:clamp(21px,3.6dvh,30px);line-height:1.3;flex-shrink:0}
+  .selection .intro{font-size:10px;line-height:1.5;margin:8px 0 14px;letter-spacing:0;flex-shrink:0}
+  .mission-map{flex:1;min-height:0;max-height:none;aspect-ratio:auto;margin:0 0 14px}
+  .round-panel{margin:0;padding:0;flex-shrink:0}
+  .round-panel .round-row{padding:0}
+  .round-panel .round-row button{min-height:42px;padding:10px}
+  .map-node{width:58px;gap:5px}
+  .node-circle{width:38px;height:38px;font-size:20px}
+  .map-node,.map-node:hover:not(:disabled),.map-node:active:not(:disabled){transform:translate(-50%,-19px)}
+  .map-node .node-name{font-size:9px}
+  #save-note{font-size:9px;margin:4px 0 0}
+}
+html{margin:0;padding:0;background:#0c0b10}
+body{margin:0;padding:0}
+@media(orientation:landscape) and (max-height:600px) and (max-width:1400px){
+  html{height:100%;overflow:hidden}
+  body{position:fixed;inset:0;width:100%;height:100dvh;overscroll-behavior:none}
+  main{width:100%;height:100%;min-height:0}
+}
